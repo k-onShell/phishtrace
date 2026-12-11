@@ -1,0 +1,27 @@
+Return-Path: <bounce@mailer.example.net>
+Authentication-Results: mx.example.org;
+ spf=softfail smtp.mailfrom=mailer.example.net;
+ dkim=none; dmarc=fail header.from=example.net
+From: "support@bank.example" <alerts@mailer.example.net>
+Reply-To: helpdesk@collect.example.com
+To: user@example.org
+Subject: Your account will be closed
+Date: Mon, 02 Mar 2026 09:12:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sample-boundary"
+
+--sample-boundary
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<p>Confirm your details:</p>
+<a href=3D"http://192.0.2.15/login">https://www.bank.example/login</a>
+
+--sample-boundary
+Content-Type: application/octet-stream; name="statement.pdf.js"
+Content-Disposition: attachment; filename="statement.pdf.js"
+Content-Transfer-Encoding: base64
+
+SGFybWxlc3Mgc2FtcGxlLg==
+
+--sample-boundary--

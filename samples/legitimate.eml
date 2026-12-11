@@ -1,0 +1,9 @@
+Return-Path: <alice@example.org>
+Authentication-Results: mx.example.org; spf=pass; dkim=pass; dmarc=pass
+From: Alice <alice@example.org>
+To: user@example.org
+Subject: Meeting notes
+Date: Mon, 02 Mar 2026 10:00:00 +0000
+Content-Type: text/html; charset=utf-8
+
+<p>The notes are at <a href="https://docs.example.org/notes">docs.example.org/notes</a>.</p>
